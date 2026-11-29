@@ -16,7 +16,7 @@ public class OpenApiConfig {
     public OpenAPI apiInfo() {
         return new OpenAPI().info(new Info()
                 .title("API de Agendamiento de Citas - Consulta Externa")
-                .version("1.0.0")
+                .version("1.0.1")
                 .description("Microservicio con arquitectura hexagonal para la E.S.E. Hospital Departamental "
                         + "de Sabanalarga (Atlántico). Trabajo Colaborativo Contextualizado - Universidad de Cartagena.")
                 .contact(new Contact().name("Nezareth Niño")));
