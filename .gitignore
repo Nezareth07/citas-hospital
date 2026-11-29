@@ -1,0 +1,37 @@
+# Compilación de Maven
+target/
+*.class
+*.jar
+*.war
+
+# Registros
+*.log
+logs/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secretos y variables de entorno (nunca subir)
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.jks
+application-secret*.yml
+application-secret*.properties
+
+# Reportes locales de Newman
+newman/
