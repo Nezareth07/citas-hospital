@@ -1,0 +1,16 @@
+# Configuración para pruebas automáticas (CI): base de datos H2 en memoria.
+spring:
+  datasource:
+    url: jdbc:h2:mem:citas;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  flyway:
+    enabled: false   # el índice parcial de PostgreSQL no existe en H2
+
+app:
+  zona-horaria: America/Bogota
