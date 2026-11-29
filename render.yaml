@@ -3,6 +3,7 @@
 databases:
   - name: citas-db
     plan: free
+    postgresMajorVersion: "16"
     databaseName: citas_hospital
     user: citas_user
 
